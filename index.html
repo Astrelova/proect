@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивный сайт - Проект</title>
+    
+    <!-- Подключаем шрифты как в задании -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка сайта с видео -->
+    <header class="header">
+        <div class="video-container">
+            <video autoplay muted loop playsinline id="headerVideo">
+                <source src="video.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео тег.
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <!-- Навигация -->
+        <nav class="navbar">
+            <div class="container nav-container">
+                <a href="#" class="logo">MySite</a>
+                
+                <!-- Десктопное меню -->
+                <ul class="desktop-menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li class="dropdown">
+                        <a href="#services">Услуги <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-content">
+                            <li><a href="#web">Веб-разработка</a></li>
+                            <li><a href="#design">Дизайн</a></li>
+                            <li><a href="#seo">SEO</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+                
+                <!-- Мобильное меню (бургер) -->
+                <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Мобильное меню (скрыто по умолчанию) -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <a href="#" class="mobile-logo">MySite</a>
+                <div class="mobile-close" id="mobileClose">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            <ul class="mobile-nav">
+                <li><a href="#home">Главная</a></li>
+                <li class="mobile-dropdown">
+                    <a href="#services" class="mobile-dropdown-toggle">Услуги <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-content">
+                        <li><a href="#web">Веб-разработка</a></li>
+                        <li><a href="#design">Дизайн</a></li>
+                        <li><a href="#seo">SEO</a></li>
+                    </ul>
+                </li>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </div>
+        
+        <!-- Заголовок в шапке -->
+        <div class="header-content">
+            <div class="container">
+                <h1 class="header-title">Создаем современные сайты</h1>
+                <p class="header-subtitle">Разработка, дизайн и продвижение для вашего бизнеса</p>
+                <a href="#contact-form" class="header-btn">Начать проект</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+        <section class="section" id="services">
+            <div class="container">
+                <h2 class="section-title">Наши услуги</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Веб-разработка</h3>
+                        <p>Создание современных адаптивных сайтов и веб-приложений.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>Дизайн</h3>
+                        <p>Уникальный дизайн, который привлекает внимание клиентов.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>SEO продвижение</h3>
+                        <p>Повышение видимости вашего сайта в поисковых системах.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-dark" id="about">
+            <div class="container">
+                <h2 class="section-title">О нашей компании</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Мы - команда профессионалов, специализирующихся на создании современных веб-сайтов и приложений. Наша цель - помочь вашему бизнесу развиваться в цифровом пространстве.</p>
+                        <p>С 2020 года мы реализовали более 50 проектов для клиентов из различных сфер бизнеса.</p>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <img src="foto.jpg" alt="Наша команда" class="team-image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайдер -->
+        <section class="section" id="portfolio">
+            <div class="container">
+                <h2 class="section-title">Наши работы</h2>
+                <div class="slider-container">
+                    <div class="slider" id="slider">
+                        <div class="slide active">
+                            <div class="slide-content">
+                                <h3>Корпоративный сайт</h3>
+                                <p>Современный дизайн, адаптивная верстка</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-content">
+                                <h3>Интернет-магазин</h3>
+                                <p>Полный цикл разработки и интеграции</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-content">
+                                <h3>Лендинг пейдж</h3>
+                                <p>Высокая конверсия, современный дизайн</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider-controls">
+                        <button class="slider-btn prev" id="prevSlide">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="slider-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                        <button class="slider-btn next" id="nextSlide">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма для связи -->
+        <section class="section section-dark" id="contact">
+            <div class="container">
+                <h2 class="section-title">Свяжитесь с нами</h2>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="service">Услуга</label>
+                        <select id="service" name="service">
+                            <option value="web">Веб-разработка</option>
+                            <option value="design">Дизайн</option>
+                            <option value="seo">SEO продвижение</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5"></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <span class="btn-text">Отправить сообщение</span>
+                            <span class="btn-loading" style="display: none;">
+                                <i class="fas fa-spinner fa-spin"></i> Отправка...
+                            </span>
+                        </button>
+                    </div>
+                    
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 MySite. Все права защищены.</p>
+            <p>Проект выполнен в рамках учебного задания</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
